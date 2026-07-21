@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabor & Arte</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Sabor & Arte</h1>
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="menu.html">Menu</a>
+        <a href="especialidades.html">Especialidades</a>
+        <a href="grupos.html">Grupos</a>
+        <a href="reservas.html">Reservas</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>Sabores que despertam emoções</h2>
+        <p>Descobre uma experiência única em cada prato</p>
+        <button>Ver Menu</button>
+    </div>
+</section>
+
+<section class="sobre">
+    <h2>Sobre nós</h2>
+    <p>No Sabor & Arte, combinamos ingredientes frescos com paixão pela cozinha para criar momentos inesquecíveis.</p>
+</section>
+
+<footer>
+    <p>© 2026 Sabor & Arte</p>
+
+    <a href="privacidade.html">Política de Privacidade</a>
+
+    <a href="#">Instagram</a>
+    <a href="#">Facebook</a>
+</footer>
+
+<script>
+    document.querySelector("button").addEventListener("click", function() {
+        window.location.href = "menu.html";
+    });
+</script>
+
+<div id="cookieBanner" class="cookie-banner">
+    <p>Este site utiliza cookies. <a href="privacidade.html">Saber mais</a></p>
+    <button id="acceptCookies">Aceitar</button>
+</div>
+
+<script>
+if (!localStorage.getItem("cookiesAccepted")) {
+    document.getElementById("cookieBanner").style.display = "block";
+}
+
+document.getElementById("acceptCookies").addEventListener("click", function() {
+    localStorage.setItem("cookiesAccepted", "true");
+    document.getElementById("cookieBanner").style.display = "none";
+});
+</script>
+
+</body>
+</html>

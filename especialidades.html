@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Especialidades - Sabor & Arte</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Sabor & Arte</h1>
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="menu.html">Menu</a>
+        <a href="especialidades.html">Especialidades</a>
+        <a href="grupos.html">Grupos</a>
+        <a href="reservas.html">Reservas</a>
+    </nav>
+</header>
+
+<section class="especialidades">
+    <h2>As Nossas Especialidades</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c" alt="Prato 1">
+            <h3>Risotto de Camarão</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2" alt="Prato 2">
+            <h3>Pizza Gourmet</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba" alt="Prato 3">
+            <h3>Carne Premium</h3>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Sabor & Arte</p>
+
+    <a href="privacidade.html">Política de Privacidade</a>
+</footer>
+
+<div id="cookieBanner" class="cookie-banner">
+    <p>Este site utiliza cookies. <a href="privacidade.html">Saber mais</a></p>
+    <button id="acceptCookies">Aceitar</button>
+</div>
+
+<script>
+if (!localStorage.getItem("cookiesAccepted")) {
+    document.getElementById("cookieBanner").style.display = "block";
+}
+
+document.getElementById("acceptCookies").addEventListener("click", function() {
+    localStorage.setItem("cookiesAccepted", "true");
+    document.getElementById("cookieBanner").style.display = "none";
+});
+</script>
+</body>
+</html>

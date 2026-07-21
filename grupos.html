@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grupos - Sabor & Arte</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Sabor & Arte</h1>
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="menu.html">Menu</a>
+        <a href="especialidades.html">Especialidades</a>
+        <a href="grupos.html">Grupos</a>
+        <a href="reservas.html">Reservas</a>
+    </nav>
+</header>
+
+<section class="grupos">
+    <h2>Menus para Grupos</h2>
+
+    <div class="grupo">
+        <button onclick="toggleMenu('menu1')">Menu Bronze - 15€</button>
+        <div id="menu1" class="conteudo">
+            <p>Entrada + Prato + Bebida</p>
+        </div>
+    </div>
+
+    <div class="grupo">
+        <button onclick="toggleMenu('menu2')">Menu Prata - 25€</button>
+        <div id="menu2" class="conteudo">
+            <p>Entrada + Prato + Sobremesa + Bebida</p>
+        </div>
+    </div>
+
+    <div class="grupo">
+        <button onclick="toggleMenu('menu3')">Menu Ouro - 35€</button>
+        <div id="menu3" class="conteudo">
+            <p>Tudo incluído + bebida premium</p>
+        </div>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Sabor & Arte</p>
+
+    <a href="privacidade.html">Política de Privacidade</a>
+</footer>
+
+<script>
+function toggleMenu(id) {
+    var menu = document.getElementById(id);
+    if (menu.style.display === "block") {
+        menu.style.display = "none";
+    } else {
+        menu.style.display = "block";
+    }
+}
+</script>
+
+<div id="cookieBanner" class="cookie-banner">
+    <p>Este site utiliza cookies. <a href="privacidade.html">Saber mais</a></p>
+    <button id="acceptCookies">Aceitar</button>
+</div>
+
+<script>
+if (!localStorage.getItem("cookiesAccepted")) {
+    document.getElementById("cookieBanner").style.display = "block";
+}
+
+document.getElementById("acceptCookies").addEventListener("click", function() {
+    localStorage.setItem("cookiesAccepted", "true");
+    document.getElementById("cookieBanner").style.display = "none";
+});
+</script>
+
+</body>
+</html>

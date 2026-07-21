@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservas - Sabor & Arte</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Sabor & Arte</h1>
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="menu.html">Menu</a>
+        <a href="especialidades.html">Especialidades</a>
+        <a href="grupos.html">Grupos</a>
+        <a href="reservas.html">Reservas</a>
+    </nav>
+</header>
+
+<section class="reservas">
+    <h2>Reserva a tua mesa</h2>
+
+    <form id="formReserva">
+        <input type="text" placeholder="Nome" required>
+        <input type="email" placeholder="Email" required>
+        <input type="date" required>
+        <input type="number" placeholder="Número de pessoas" required>
+        <button type="submit">Reservar</button>
+    </form>
+
+    <p id="mensagem"></p>
+
+</section>
+
+<footer>
+    <p>© 2026 Sabor & Arte</p>
+
+    <a href="privacidade.html">Política de Privacidade</a>
+</footer>
+
+<script>
+document.getElementById("formReserva").addEventListener("submit", function(e) {
+    e.preventDefault();
+    document.getElementById("mensagem").innerText = "Reserva enviada com sucesso!";
+});
+</script>
+
+<div id="cookieBanner" class="cookie-banner">
+    <p>Este site utiliza cookies. <a href="privacidade.html">Saber mais</a></p>
+    <button id="acceptCookies">Aceitar</button>
+</div>
+
+<script>
+if (!localStorage.getItem("cookiesAccepted")) {
+    document.getElementById("cookieBanner").style.display = "block";
+}
+
+document.getElementById("acceptCookies").addEventListener("click", function() {
+    localStorage.setItem("cookiesAccepted", "true");
+    document.getElementById("cookieBanner").style.display = "none";
+});
+</script>
+
+</body>
+</html>
