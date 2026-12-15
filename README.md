@@ -34,6 +34,14 @@ O objetivo foi construir um website com várias páginas, uma navegação intuit
 - Aplicar conhecimentos de HTML e CSS
 - Melhorar a experiência em diferentes dispositivos
 
+
+## 🌐 Ver o projeto online
+
+Experimenta o website Sabor & Art:
+
+[🍽️ Visitar Sabor & Art](https://chrisfernandes2025.github.io/Restaurante-site/)
+
+
 ## 👩‍💻 Autora
 
 **Christina Fernandes**
