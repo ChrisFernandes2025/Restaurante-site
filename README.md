@@ -1,11 +1,11 @@
 
-# 🍽️ Sabor & Art | Website de Restaurante
+# 🍽️ Sabor & Arte | Website de Restaurante
 
 Projeto desenvolvido por Christina Fernandes durante a formação em Front-End Developer na Tokio School.
 
 ## 💜 Sobre o projeto
 
-O Sabor & Art é um website de restaurante criado para colocar em prática os meus conhecimentos de desenvolvimento web.
+O Sabor & Arte é um website de restaurante criado para colocar em prática os meus conhecimentos de desenvolvimento web.
 
 O objetivo foi construir um website com várias páginas, uma navegação intuitiva e um design adaptado a diferentes dispositivos.
 
@@ -35,11 +35,12 @@ O objetivo foi construir um website com várias páginas, uma navegação intuit
 - Melhorar a experiência em diferentes dispositivos
 
 
-## 🌐 Ver o projeto online
+## 📸 Pré-visualização do projeto
 
-Experimenta o website Sabor & Art:
+![Página inicial do Sabor & Arte](sabor-e-arte-inicio.png)
 
-[🍽️ Visitar Sabor & Art](https://chrisfernandes2025.github.io/Restaurante-site/)
+🌐 [Visitar o website Sabor & Arte](https://chrisfernandes2025.github.io/Restaurante-site/)
+
 
 
 ## 👩‍💻 Autora
