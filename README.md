@@ -37,7 +37,9 @@ O objetivo foi construir um website com várias páginas, uma navegação intuit
 
 ## 📸 Pré-visualização do projeto
 
-![Página inicial do Sabor & Arte](sabor-e-arte-inicio.png)
+
+![Página inicial do Sabor & Arte](sabor-e-arte-inicio.png.png)
+
 
 🌐 [Visitar o website Sabor & Arte](https://chrisfernandes2025.github.io/Restaurante-site/)
 
